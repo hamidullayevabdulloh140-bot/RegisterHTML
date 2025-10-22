@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://images.pexels.com/photos/167684/pexels-photo-167684.jpeg') no-repeat center/cover;
+}
+form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  width: 900px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+h1 {
+  color: #fff;
+  margin-bottom: 30px;
+  font-size: 28px;
+  text-align: left;
+}
+h2 {
+  font-size: 20px;
+  color: rgb(97, 96, 96);
+  text-align: left;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.reg    {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.box label {
+  display: block;
+  color: #fff;
+  font-weight: 500;
+  font-size: 18px;
+  margin: 10px 0 5px;
+  
+}
+.box input {
+  width: 250px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  outline: none;
+  color: black;
+  transition: 0.3s;
+}
+
+button {
+  margin-top: 30px;
+  width: 170px;
+  height: 35px;
+  padding: 10;
+  border: none;
+  border-radius: 10px;
+  background: #5563DE;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+} 
+button:hover {
+  background: #3f4ab2;
+  width: 171px;
+  height: 36px;
+}
+
